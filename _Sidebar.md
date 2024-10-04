@@ -8,7 +8,7 @@
 
 _mint.tablet.td.1 / Leon Starr / Version 0.4.0_
 
-#### [Class Diagram](https://github.com/modelint/tablet/blob/presentation/documentation/tablet_subsystem_class_diagram.pdf)
+#### [Class Diagram](https://github.com/modelint/tablet-qt/blob/main/documentation/tablet_subsystem_class_diagram.pdf)
 
 ##### Class descriptions
 + [[Asset]]
