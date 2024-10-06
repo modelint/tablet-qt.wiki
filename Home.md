@@ -19,4 +19,4 @@ But both Tablet implementations serve the same purpose with the same functionali
 A model diagramming client such as my Flatland diagram generator is completely insulated from the
 specifics of any particular graphics library.
 
-Consequently, the Flatland isn't affected by the migration from Cairo to Qt.
+Consequently, the Flatland isn't affected by the migration from Cairo to Qt, which was, of course, the whole point of devising the tablet service.
