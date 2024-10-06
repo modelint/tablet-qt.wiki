@@ -11,10 +11,13 @@ frame_layer = my_tablet.add_layer(name='frame', presentation='default', drawing_
 
 ImageE.add(layer=frame_layer, resource_path=Path("mint_logo_medium.png"),
                    lower_left=Position(1150, 50), size=Rect_Size(10, 10))
-
 ```
 Here we instantiate the predefined `frame` layer which is just below the already instantiated `diagram` layer.
 We then use the ImageE (Image Element) class to load the Model Integration logo from a png file onto that layer.
+
+In the first line above, we specify the predefined `frame` name and then provide a yaml defined Presentation named `default` and a Drawing Type, also yaml defined, named `OS Engineer large frame`.
+
+The Presentation defines all of the Assets that can be used on this Layer. The Drawing Type happens to be a border inset by about 1/2 inch all the way around the Layer with a title block consisting of multiple rectangles for meta data fields in the lower right corner of the `frame` Layer.  All of this will be rendered before the `diagram` content is rendered.
 
 
 
