@@ -2,7 +2,7 @@
 
 [[Create the tablet]]
 
-[[Draw a rectangle]]
+[[Draw a rectangular asset]]
 
 ---
 
