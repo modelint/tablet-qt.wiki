@@ -60,3 +60,7 @@ my_tablet.add_layer(name='review', presentation='default', drawing_type="standar
 
 my_tablet.TextE.add_line(layer=my_tablet['review'], asset='status comment', lower_left=Position(417, 229), text='Acceptable')
 ```
+
+The user must first edit the yaml config files to provide the drawing type, presentation, and assets that apply to the user specified Drawing Type. The name `review` is chosen to name the Layer which will be drawn after all instantiated predefined Layers and any custom Layers that may have been added by the user.
+
+In the next line, a Text Element is added to this custom layer. The Asset must be referenced in the drawing_types.yaml file and defined in the text_styles.yaml file.
