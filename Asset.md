@@ -10,6 +10,8 @@ The Asset abstraction makes it possible to define the various presentation chara
 
 1. Name + Drawing type
 
+Assets are named uniquely within a Drawing Type.
+
 ### Attributes
 
 #### Name
@@ -20,3 +22,8 @@ The name `state name only compartment`, for example, could describe a state on a
 Or a `transition name` might specify the `p9body: (Palatino, size 9, black ... )` font with a white background.
 
 **Type:** Asset Name, based on Name
+
+#### Form
+Whether or not all associated Presentations should be defined for a shape or text.
+
+**Type:** [ text | shape ]
