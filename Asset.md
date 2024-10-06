@@ -24,6 +24,7 @@ Or a `transition name` might specify the `p9body: (Palatino, size 9, black ... )
 **Type:** Asset Name, based on Name
 
 #### Form
-Whether or not all associated Presentations should be defined for a shape or text.
 
-**Type:** [ text | shape ]
+When you create an Asset Presentation for this Asset its either going to be a Shape or Text Presentation. The `state name only compartment` example in the class description above would require one or more Shape Presentations while `transition name` would be styled with one or more Text Presentations.
+
+**Type:** [ shape | text ]
