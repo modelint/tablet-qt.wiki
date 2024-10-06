@@ -6,6 +6,8 @@
 
 [[Draw a text asset]]
 
+[[Add a new layer]]
+
 ---
 
 ## Tablet Class Model
