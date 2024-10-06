@@ -19,9 +19,14 @@ In the first line above, we specify the predefined `frame` name and then provide
 
 The Presentation defines all of the Assets that can be used on this Layer. The Drawing Type happens to be a border inset by about 1/2 inch all the way around the Layer with a title block consisting of multiple rectangles for meta data fields in the lower right corner of the `frame` Layer.  All of this will be rendered before the `diagram` content is rendered.
 
+The add_layer method returns a reference to the instantiated Layer that you can use as input to any element add methods for adding content to the layer. In our example, we specify the returned value, frame_layer, as input to the ImageE.add method.
 
+In fact, you don't really need the returned value as you could just look it up by name as shown:
 
-
+```
+ImageE.add(layer=my_tablet.layer['frame'], resource_path=Path("mint_logo_medium.png"),
+                   lower_left=Position(1150, 50), size=Rect_Size(10, 10))
+```
 
 In order of rendering, the predefined layers are: 'sheet', 'grid', 'frame', 'diagram', 'scenario', 'annotation'
 
