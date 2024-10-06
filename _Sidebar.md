@@ -3,6 +3,7 @@
 [[Create the tablet]]
 
 [[Draw a rectangle]]
+
 ---
 
 ## Tablet Class Model
