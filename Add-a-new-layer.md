@@ -22,7 +22,11 @@ You aren't required to use them as intended or at all, but if you want to draw c
 
 Above the diagram layer you have:
 
+The `scenario` layer where you can might draw cases or instance specifics. For example, let's say you create a state machine for an elevator door. You could draw visualizations of two separate door instances, say door 1 and door 2 above or next two the states they might assume. Door 1 might be in the closing state while door 2 is opening.  The door images would probably be drawn with some other application, saves as png files and then imported as image elements onto the `scenaro` layer.
 
+The `annotation` layer is for miscellaneous notes that you might want to display on or next to your diagram elements.
+
+Again, you don't have to use either of these layers as intended. And if you want more than two layers above your diagram layer you will need to add custom layers.
 
 
 
