@@ -34,5 +34,13 @@ Each layer of a tablet is associated with a single drawing type, so you might us
 
 ### presentation
 
+A presentation defines the text and shape styles applied to a given diagram type. In our example, you might have one presentation that puts all the text in a sans serif font with certain sizes for each text element and draws all states with a 2pt border.  Let's call this one 'default'. But then you might define another presentation named 'tiny' where you use a possibly different set of fonts, sizes and make the state borders 1 pt. The drawing type defines what can be drawn (states, transitions, etc) while the presentation defines the styles used to display those elements. Our example specifies a presentation named 'default'.
+
+Again, all this is defined in the yaml files.
+
+### layer
+
+
+
 
 
