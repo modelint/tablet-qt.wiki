@@ -4,9 +4,26 @@ There are two kinds of layers you might add to a Tablet, predefined and custom.
 
 A predefined layer is a built in name and rendering order that can be associated with new drawing content.
 
-Even though the layer is predefined, you must explicitly *add* it before you can start adding Elements to it.
+Even though the layer is predefined, you must explicitly *instantiate* or add it before you can start drawing Elements on it.
 
 In order of rendering, the predefined layers are: 'sheet', 'grid', 'frame', 'diagram', 'scenario', 'annotation'
+
+When you first create a Tablet, the `diagram` layer is instantiated automatically. That's because the primary content, the model diagram, should be drawn there.
+
+Underneath the diagram layer you have:
+
+The `sheet` layer is intended for any color or texture or other background patterns that you might wnat to draw to texture the sheet.
+
+The `grid` layer is a diagnostic grid or any other pattern that you might draw to calibrate locations on the tablet.
+
+The `frame` layer is where you should draw your title block, border frame, your organization's logo and so forth.
+
+You aren't required to use them as intended or at all, but if you want to draw content underneath your model diagram, you can use any combination of these layers.
+
+Above the diagram layer you have:
+
+
+
 
 
 ```
