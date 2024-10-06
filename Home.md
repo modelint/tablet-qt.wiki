@@ -21,4 +21,4 @@ specifics of any particular graphics library.
 
 Consequently, the Flatland isn't affected by the migration from Cairo to Qt, which was, of course, the whole point of devising the tablet service.
 
-In the sidebar you will see references both to the documentation and a class model of the tablet semantics.
+In the sidebar you will see references both to the documentation and a class model of the semantics used to design both Tablet and TabletQt.
