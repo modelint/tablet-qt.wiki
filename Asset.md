@@ -9,9 +9,11 @@ The Asset abstraction makes it possible to define the various presentation chara
 #### Name
 A name that describes the purpose or usage of a text or graphical Element in the context of some Drawing Type.
 
-The name `state name only compartment`, for example, describes a state on an `xUML state machine diagram` Drawing Type corresponding to a rounded rectangle with a white fill and a `normal: (no dash, width 1, black)` line style. 
+The name `state name only compartment`, for example, could describe a state on an `xUML state machine diagram` Drawing Type corresponding to a rounded rectangle with a white fill and a `normal: (no dash, width 1, black)` line style.
 
-**Type:** Store ID, based on the Nominal type
+Or a `transition name` might specify the `p9body: (Palatino, size 9, black ... )` font with a white background.
+
+**Type:** Asset Name, based on Name
 
 ### Attributes
 
