@@ -1,6 +1,7 @@
 ### How to use Tablet
 
 [[Create the tablet]]
+
 [[Draw a rectangle]]
 ---
 
