@@ -13,10 +13,22 @@ tablet_size = Rect_Size(17*72, 22*72) # ANSI C 17x22 inch converted to points (h
 tablet = Tablet(size=Rect_Size(17*72, 22*72), output_file=pdf_output_path, drawing_type="xUML state machine diagram",
                             presentation="default", layer="diagram")
 ```
-### Size
+### size
 
 The tablet is a finite size, and the idea is to support engineering sheet sizes, though you can choose any size you want.
 The size must be specified in points using the Rect_Size named tuple which specifies height and width. The example gives us an ANSI C sheet in landscape orientation. You cannot resize a tablet after it is created.
+
+### output_file
+
+This is a Path object that specifies the destination of the generated pdf file.
+
+### drawing_type
+
+Specifies what kind of drawing you are creating on the initial tablet layer. Here we specify an "xUML state machine diagram" which is a specialization of a standard UML/SysML statechart that supports Executable UML. A number of drawing types come predefined, but it is possible to edit a set of yaml files to define your own.
+
+The list of predefined drawing types can be found in the drawing_types.yaml file in the site installation.
+
+<more to come regarding how these files are made available to the user, how to edit them and so forth. For now, you just have to go look in the site package in the tabletqt/config directory.
 
 
 
