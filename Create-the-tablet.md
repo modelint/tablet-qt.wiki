@@ -30,5 +30,9 @@ The list of predefined drawing types can be found in the drawing_types.yaml file
 
 <more to come regarding how these files are made available to the user, how to edit them and so forth. For now, you just have to go look in the site package in the tabletqt/config directory.
 
+Each layer of a tablet is associated with a single drawing type, so you might use more than one in the same tablet. This parameter is specifying an initial diagram type since a tablet must have at least one layer and this is initialized when the tablet is first created.
+
+### presentation
+
 
 
