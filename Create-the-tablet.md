@@ -40,6 +40,10 @@ Again, all this is defined in the yaml files.
 
 ### layer
 
+A layer is a set of graphic content that is rendered as a unit. If you have more than one, they are stacked vertically so that layers higher up are rendered on top of the one just below it. You can think of this as a z axis where the bottom layer is at zero going upward.
+
+A common use case
+
 
 
 
