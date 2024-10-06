@@ -1,7 +1,9 @@
 A unit of text or graphics placed and rendered on a Layer and styled by an Asset.
 
 ### Identifiers
-1. ID
+1. ID + Layer
+
+Elements are numbered uniquely within a Layer.
 
 ### Attributes
 
