@@ -40,6 +40,8 @@ Again, all this is defined in the yaml files.
 
 ### layer
 
+In our example, we choose the predefined 'diagram' layer where our state machine content will be drawn.
+
 A layer is a set of graphic content rendered as a unit. If you use more than one layer, they are stacked vertically so that a layer higher up is rendered on top of the one just below it. You can think of this as a z axis where the bottom layer is at zero going upward.
 
 A common use case to use the predefined 'sheet' layer which is underneath the predefined 'diagram' layer. You can then use a title block drawing type such as 'OS Engineer medium frame' to put the metadata such as title, date, version and maybe your organization's logo on that layer. Think of it as a pre-printed engineering sheet with blank content and little boxes for your meta data fields.
