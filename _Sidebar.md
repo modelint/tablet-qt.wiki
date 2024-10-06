@@ -4,6 +4,8 @@
 
 [[Draw a rectangular asset]]
 
+[[Draw a text asset]]
+
 ---
 
 ## Tablet Class Model
