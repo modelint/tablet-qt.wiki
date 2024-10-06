@@ -4,6 +4,10 @@ There are two kinds of layers you might add to a Tablet, predefined and custom.
 
 A predefined layer is a built in name and rendering order that can be associated with new drawing content.
 
+```
+frame_layer = cls.tablet.add_layer(name='frame', presentation='default', drawing_type="OS Engineer large frame")
+```
+
 Even though the layer is predefined, you must explicitly *instantiate* or add it before you can start drawing Elements on it.
 
 In order of rendering, the predefined layers are: 'sheet', 'grid', 'frame', 'diagram', 'scenario', 'annotation'
