@@ -40,9 +40,16 @@ Again, all this is defined in the yaml files.
 
 ### layer
 
-A layer is a set of graphic content that is rendered as a unit. If you have more than one, they are stacked vertically so that layers higher up are rendered on top of the one just below it. You can think of this as a z axis where the bottom layer is at zero going upward.
+A layer is a set of graphic content rendered as a unit. If you use more than one layer, they are stacked vertically so that a layer higher up is rendered on top of the one just below it. You can think of this as a z axis where the bottom layer is at zero going upward.
 
-A common use case
+A common use case to use the predefined 'sheet' layer which is underneath the predefined 'diagram' layer. You can then use a title block drawing type such as 'OS Engineer medium frame' to put the metadata such as title, date, version and maybe your organization's logo on that layer. Think of it as a pre-printed engineering sheet with blank content and little boxes for your meta data fields.
+
+You can then put only the state machine content on your diagram layer inside the frame (leave an inch of space all the away around as a margin, for example).
+
+While you can't edit the order or set of predefined layers, you can define your own.  Each new layer will be placed at the top of the layer stack.
+
+
+And, yes, the rendering order of predefined layers is also predefined and cannot be changed. Anyway, the
 
 
 
