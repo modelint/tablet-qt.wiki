@@ -1,6 +1,6 @@
 ### How to use Tablet
 
-(to be added)
+[[Create the tablet]]
 
 ---
 
