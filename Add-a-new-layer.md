@@ -22,6 +22,7 @@ The Presentation defines all of the Assets that can be used on this Layer. The D
 
 
 
+
 In order of rendering, the predefined layers are: 'sheet', 'grid', 'frame', 'diagram', 'scenario', 'annotation'
 
 When you first create a Tablet, the `diagram` layer is instantiated automatically. That's because the primary content, the model diagram, should be drawn there.
