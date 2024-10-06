@@ -55,7 +55,7 @@ And, yes, the rendering order of predefined layers is also predefined and cannot
 
 ### background_color (optional)
 
-The default background will be white, but you can specify something else using a predefined color name from the [colors.yaml file](colors.yaml). You can specify a predefined color or create your own by editing the yaml file.
+The default background will be white, but you can specify something else using a predefined color name from the [colors.yaml file](https://github.com/modelint/tablet-qt/blob/main/src/tabletqt/config/colors.yaml). You can specify a predefined color or create your own by editing the yaml file.
 
 
 
