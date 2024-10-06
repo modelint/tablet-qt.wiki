@@ -51,8 +51,12 @@ The `annotation` layer is for miscellaneous notes that you might want to display
 Again, you don't have to use either of these layers as intended. And if you want more than two layers above your diagram layer you will need to add custom layers.
 
 
-
-```
-```
-
 ### Adding a custom layer
+
+Here we add a custom layer that is not predefined:
+
+```
+my_tablet.add_layer(name='review', presentation='default', drawing_type="standard review notes")
+
+my_tablet.TextE.add_line(layer=my_tablet['review'], asset='status comment', lower_left=Position(417, 229), text='Acceptable')
+```
