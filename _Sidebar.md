@@ -16,7 +16,7 @@ _mint.tablet.td.1 / Leon Starr / Version 0.4.1_
 
 #### [Class Diagram](https://github.com/modelint/tablet-qt/blob/main/documentation/tablet_subsystem_class_diagram.pdf)
 
-*There are a couple of reversed associations on the diagram, and the Image class is missing in version 0.4.0. Won't be able to generate a new diagram until Flatland 2 is up and running in late 2024. So, when in doubt about the diagram, refer to the text descriptions.*
+Note: There are a couple of reversed associations on the diagram, and the Image class is missing in version 0.4.0. Won't be able to generate a new diagram until Flatland 2 is up and running in late 2024. So, when in doubt about the diagram, refer to the text descriptions below.
 
 ##### Class descriptions
 + [[Asset]]
