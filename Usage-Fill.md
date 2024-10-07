@@ -3,7 +3,7 @@ For any given usage we predefine a color mapping. For example, we could define t
 ### Identifiers
 1. Shape asset + Presentation + Drawing type
 
-Based on association multiplicity. There can be at most one Usage Fill designated for a Shape Presentation.  See R25 for more details.
+Based on association multiplicity. There can be at most one Usage Fill designated for a Shape Presentation.  See [[R23]] for more details.
 
 ### Attributes
 
