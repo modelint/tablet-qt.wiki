@@ -21,13 +21,20 @@ Note 24-10-7: There is at least one reversed association on the diagram (R19) an
 ##### Class descriptions
 + [[Asset]]
 + [[Asset Presentation]]
++ [[Closed Shape]]
++ [[Color Usage]]
 + [[Drawing Type]]
 + [[Element]]
 + [[Layer]]
++ [[Line Segment]]
++ [[Polygon]]
 + [[Presentation]]
++ [[Rectangle]]
 + [[Shape Element]]
 + [[Tablet]]
 + [[Text Element]]
++ [[Usage Fill]]
++ [[Vertex]]
 
 ##### Relationship descriptions
 + [[R1]]
