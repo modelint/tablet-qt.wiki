@@ -1,4 +1,6 @@
-description
+The collection of style options relevant to rendering a closed or open Shape Element.
+
+Here we're looking at a fill, in the case of a closed shape, 
 
 ### Identifiers
 1. Asset + Presentation + Drawing type
