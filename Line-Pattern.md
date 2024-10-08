@@ -1,5 +1,7 @@
 A line's dash pattern specified as alternating solid and blank segments.
 
+In a future version we could allow multiple consecutive solid/blank pairs to be specified for a wider variety of dash patterns.
+
 ### Identifiers
 1. Name
 
