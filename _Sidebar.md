@@ -26,6 +26,7 @@ Note 24-10-7: There is at least one reversed association on the diagram (R19) an
 + [[Drawing Type]]
 + [[Element]]
 + [[Layer]]
++ [[Line Pattern]]
 + [[Line Segment]]
 + [[Line Style]]
 + [[Polygon]]
