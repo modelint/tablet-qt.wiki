@@ -7,4 +7,4 @@ The rendering options available when drawing a line.
 
 #### Width
 
-**Type:**Points, based on Positive Rational
+**Type:** Points, based on Positive Rational
