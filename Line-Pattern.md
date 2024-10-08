@@ -8,6 +8,6 @@ In a future version we could allow multiple consecutive solid/blank pairs to be 
 ### Attributes
 
 #### Name
-A descriptive name such as 'wide dash', 'medium dash', 'short dash', or maybe something more functional such as 'imported object' or 'divider'.
+A descriptive name such as 'wide dash', 'medium dash', 'dotted', or maybe something more functional such as 'imported object' or 'divider'.
 
 **Type:** Line Pattern Name, based on Name
