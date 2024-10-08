@@ -1,5 +1,7 @@
 ### How to use Tablet
 
+[[From the command line]]
+
 [[Create the tablet]]
 
 [[Draw a rectangular asset]]
