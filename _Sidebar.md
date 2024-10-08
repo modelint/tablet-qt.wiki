@@ -32,6 +32,7 @@ Note 24-10-7: There is at least one reversed association on the diagram (R19) an
 + [[Polygon]]
 + [[Presentation]]
 + [[Rectangle]]
++ [[RGB Color]]
 + [[Shape Element]]
 + [[Shape Presentation]]
 + [[Tablet]]
