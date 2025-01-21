@@ -10,6 +10,8 @@ arrow head and the other two above it, and then a large and smaller circle shari
 the same center with the arrow pointing into it. The bigger circle has a white fill
 with the smaller having a black fill.
 
+[[images/symbol-10.png]]
+
 A common use case for symbols, in fact the motivating use case, is to support
 decorations at the end of connectors in the flatland application. So when we want
 to decorate the end of a transition in a state machine with an arrow head, the client
