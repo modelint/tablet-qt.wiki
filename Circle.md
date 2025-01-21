@@ -7,8 +7,12 @@ Why not an ellipse? No need for them at the moment.  Maybe later if some notatio
 
 #### Radius
 
-**Type:** Points
+A distance specified in Points. Must be greater than zero.
 
-#### Radius
+**Type:** Non Zero Distance, based on Points
 
-**Type:** Points
+#### Center
+
+Position relative to the Symbol bounding box. Note that it can never be 0,0 since 
+
+**Type:** Non Zero Position
