@@ -6,7 +6,13 @@ to represent a many unconditional multiplicity as two closed triangular Paths li
 [[images/symbol-10.png]]
 
 In the example above, we name the Symbol and draw two Closed Paths, each a triangle of the same
-size. The 0,0 coordinate represents the rotational axis. So when the client application (flatland)
+size. When the client application (flatland) requests placement of the Symbol somewhere on a Layer, the 0,0 
+bounding box position is placed at the requested coordinates. The client also specifies an angle of rotation,
+typically in 90 degree increments, so that the 0,0 position, the arrow head in this case, remains pointing at
+the same coordinate with its tail swung around.
+
+
+So when the client application (flatland)
 request placement of this symbol, it can also specify a rotation.
 
  and is always at the bottom center of the bounding box.
