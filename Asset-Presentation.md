@@ -1,4 +1,4 @@
-To define the styles that are applied when rendering an Asset, a Presentation is applied. See relationship description for details.
+This is how a given Asset will appear when the associated Presentation is selected. See [[R4]] description for more details.
 
 ### Identifiers
 1. Asset + Presentation + Drawing type
