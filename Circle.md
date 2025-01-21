@@ -13,6 +13,6 @@ A distance specified in Points. Must be greater than zero.
 
 #### Center
 
-Position relative to the Symbol bounding box. Note that it can never be 0,0 since the radius will always expand the bounding box to fit the circle. If, for example, the circle is at the bottom of the bounding box, it's x coordinate wil be zero, but its y coordinate must be the radius value.
+Position relative to the Symbol bounding box. Note that it can never be 0,0 since the radius will always expand the bounding box to fit the circle. If, for example, the circle is at the bottom of the bounding box, its x coordinate wil be zero, but its y coordinate must be the radius value.
 
 **Type:** Non Zero Position
