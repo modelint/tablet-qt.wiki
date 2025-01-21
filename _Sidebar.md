@@ -23,6 +23,7 @@ Note 24-10-7: There is at least one reversed association on the diagram (R19) an
 ##### Class descriptions
 + [[Asset]]
 + [[Asset Presentation]]
++ [[Circle]]
 + [[Closed Path]]
 + [[Color Usage]]
 + [[Drawing Type]]
