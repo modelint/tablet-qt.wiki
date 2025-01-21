@@ -1,6 +1,18 @@
-A Symbol is one or more Paths that together define a graphic element such as an icon or a notational element.
+A Symbol is one or more Paths that together define a drawn element such as a notation icon.
 
-For example, we can define an open state transition arrow as an Open Path with three Vertices.
+For example, we can define the double solid arrow that the Starr class modeling notation uses
+to represent a many unconditional multiplicity as two closed triangular Paths like so:
+
+[[images/symbol-10.png]]
+
+In the example above, we name the Symbol and draw two Closed Paths, each a triangle of the same
+size. The 0,0 coordinate represents the rotational axis. So when the client application (flatland)
+request placement of this symbol, it can also specify a rotation.
+
+ and is always at the bottom center of the bounding box.
+
+The surrounding bounding box that shrink wraps the Symbol definition. 
+
 
 A symbol is a bounding box containing any combination of shape elements
 such as circles, paths, and triangles. For example, you can define an xUML
@@ -10,7 +22,6 @@ arrow head and the other two above it, and then a large and smaller circle shari
 the same center with the arrow pointing into it. The bigger circle has a white fill
 with the smaller having a black fill.
 
-[[images/symbol-10.png]]
 
 A common use case for symbols, in fact the motivating use case, is to support
 decorations at the end of connectors in the flatland application. So when we want
