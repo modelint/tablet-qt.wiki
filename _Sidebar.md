@@ -16,7 +16,7 @@
 
 _mint.tablet.td.1 / Leon Starr / Version 0.4.1_
 
-#### [Class Diagram](https://github.com/modelint/tablet-qt/blob/main/documentation/presentation.pdf)
+#### [Class Diagram](https://github.com/modelint/tablet-qt/tree/main/documentation/models/presentation.pdf)
 
 Note 24-10-7: There is at least one reversed association on the diagram (R19) and the Image class hasn't been added in diagram version 0.4.0. Won't be able to generate a new diagram until Flatland 2 is up and running in late 2024. So, when in doubt about the diagram, refer to the text descriptions below as the ground truth.
 
